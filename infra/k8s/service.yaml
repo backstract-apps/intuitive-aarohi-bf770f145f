@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: intuitive-aarohi-bf770f145f-srv
+spec:
+  selector:
+    app: intuitive-aarohi-bf770f145f
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
